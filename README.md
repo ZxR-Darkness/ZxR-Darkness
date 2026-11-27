@@ -31,5 +31,4 @@
   <img src="https://raw.githubusercontent.com/Flowseal/Flowseal/refs/heads/output/github-contribution-grid-snake-dark.svg" width="600" alt="GitHub Snake" />
   <br>
   <br>
-  <i>«Этот репозиторий — не инструкция и не проект. Это место для фиксации состояния, мыслей и тьмы, когда она говорит.»</i>
 </div>
